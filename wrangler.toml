@@ -12,8 +12,13 @@ assets = { directory = "./public" }
 # KV 存储（用于存放模块文件）
 [[kv_namespaces]]
 binding = "FORWARD"
-id = "4006600d8c7d4bddbd6c083afe653720"
-preview_id = "4006600d8c7d4bddbd6c083afe653720"
+id = "0cc48b9b83df4a2584f27e891b21872b"
+preview_id = "0cc48b9b83df4a2584f27e891b21872b"
+
+[[kv_namespaces]]
+binding = "MODULES_KV"
+id = "0cc48b9b83df4a2584f27e891b21872b"
+preview_id = "0cc48b9b83df4a2584f27e891b21872b"
 
 # D1 数据库（用于存放模块元数据）
 [[d1_databases]]
