@@ -1,0 +1,205 @@
+{
+  "title": "Rex NSFW 清理包（GitHub版，22源，去91Porn和XVideos）",
+  "description": "去掉元数据不在文件头的两个源做对照",
+  "icon": "https://rex.lzr52o.ccwu.cc/icon.png",
+  "widgets": [
+    {
+      "id": "Missav",
+      "title": "MissAV_ovo",
+      "description": "MissAV 视频聚合模块，支持其他模块聚合missav资源、支持高清海报、封面图、预告片、相似推荐、演员信息及头像",
+      "requiredVersion": "0.0.1",
+      "version": "3.2.3",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖|CC|EL|Eric|墨白",
+      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/MissAV_41_4vk2.js"
+    },
+    {
+      "id": "Pornhub_int",
+      "title": "Pornhub",
+      "description": "Pornhub 视频聚合模块，解决列表加载慢的问题、新增详情页演员、剧照功能，全局搜索",
+      "requiredVersion": "0.0.1",
+      "version": "2.1.0",
+      "author": "海带|EL",
+      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/pornhub__1__97_cgen.js"
+    },
+    {
+      "id": "forward.123av",
+      "title": "123AV",
+      "description": "123AV 日本 AV 在线观看模块。支持最新 / 热门 / 有码 / 无码 / 无码流出分类浏览，35 万+ 影片。",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.1",
+      "author": "EL",
+      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/123av__1.js"
+    },
+    {
+      "id": "forward.beeg",
+      "title": "Beeg",
+      "description": "Beeg 视频模块 — 多频道/多模特浏览，HLS 多画质播放",
+      "requiredVersion": "0.0.1",
+      "version": "1.1.0",
+      "author": "EL",
+      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/beeg__1.js"
+    },
+    {
+      "id": "forward.fyptt",
+      "title": "FYPTT",
+      "description": "FYPTT — 竖屏短视频聚合",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "EL",
+      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/fyptt.js"
+    },
+    {
+      "id": "forward.kbjfan",
+      "title": "KBJFan",
+      "description": "KBJFan 视频模块 — Korean BJ Dance / Korean BJ Nude",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "EL",
+      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/kbjfan_24_vh7i.js"
+    },
+    {
+      "id": "forward.papapa",
+      "title": "啪啪啪",
+      "description": "啪啪啪（聚合分类）",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.1",
+      "author": "AiKuai",
+      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/papapa_45_6kkm.js"
+    },
+    {
+      "id": "forward.pornhub.tut",
+      "title": "Pornhub",
+      "description": "Pornhub 热门/最新/分类/搜索，详情页提取真实 HLS 播放地址 | 频道：https://t.me/nostremby",
+      "requiredVersion": "0.0.1",
+      "version": "3.5.1",
+      "author": "宝宝巴士",
+      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/Pornhub_TuT_98_53uo.js"
+    },
+    {
+      "id": "forward.pubjav",
+      "title": "PUBJAV",
+      "description": "PUBJAV 日本 AV 在线观看模块。\\n支持分类浏览：有码 / 无码 / 素人 / 无码破解 / 无码流出。\\n支持番号/标题搜索、多画质 HLS 播放、演员/分类关联跳转。\\n数据源: https://pubjav.com — 每日更新，10万+ 部影片。",
+      "requiredVersion": "0.0.1",
+      "version": "1.1.1",
+      "author": "EL",
+      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/pubjav__1__100_y2ls.js"
+    },
+    {
+      "id": "forward.taolusm",
+      "title": "套路SM",
+      "description": "套路SM 视频模块 — 最新、直播回放、剧情调教、日韩、欧美、免费试看",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "EL",
+      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/tlsm_111_chdl.js"
+    },
+    {
+      "id": "forward.tikporn",
+      "title": "Tik.Porn",
+      "description": "Tik.Porn — 短视频聚合",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "EL",
+      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/tikporn_110_ygfa.js"
+    },
+    {
+      "id": "forward.wow",
+      "title": "WOW.4K",
+      "description": "WOW.XXX — 聚合 Brazzers / BLACKED / Vixen 等顶级付费站的高清视频",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "EL",
+      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/wow_116_1mxi.js"
+    },
+    {
+      "id": "forward.xgroovy",
+      "title": "XGroovy 视频",
+      "description": "XGroovy 成人视频聚合浏览",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "AiKuai",
+      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/XGR_118_3tx4.js"
+    },
+    {
+      "id": "forward.xxxfollow",
+      "title": "XXXFollow",
+      "description": "XXXFollow — 短视频聚合",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "EL",
+      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/xxxfollow_128_txmz.js"
+    },
+    {
+      "id": "forward.yesporn",
+      "title": "YesPorn VIP",
+      "description": "YesPorn VIP — 高清成人视频",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "EL",
+      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/yesporn_129_iw0u.js"
+    },
+    {
+      "id": "gm.javplayer",
+      "title": "JavPlayer",
+      "description": "JavPlayer — 免费JAV在线播放，日韩有码/无码/中文字幕",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "EL",
+      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/javplayer_22_kihc.js"
+    },
+    {
+      "id": "gm.xHamster.gm",
+      "title": "xHamster",
+      "description": "xHamster 是一个以用户上传内容（UGC）为核心的成人视频网站和社区平台，创立于 2007 年，由 Hammy Media Ltd. 运营，总部位于塞浦路斯利马索尔。",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.1",
+      "author": "GM",
+      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/xhamster__2__121_mjjk.js"
+    },
+    {
+      "id": "hanime1Tao",
+      "title": "hanime1",
+      "description": "搜索·标签·分类·推荐·预告·作者",
+      "requiredVersion": "0.0.2",
+      "version": "2.2.1",
+      "author": "廿二日",
+      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/hanime1-2.2.1_11_i0h7.js"
+    },
+    {
+      "id": "jable_int",
+      "title": "Jable",
+      "description": "Jable分类浏览.全局搜索.标签.女优.预告.推荐.聚合",
+      "requiredVersion": "0.0.2",
+      "version": "2.5.0",
+      "author": "nibiru｜MakkaPakka｜廿二日",
+      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/jable_18_e6yh.js"
+    },
+    {
+      "id": "javday_int",
+      "title": "JAVDay",
+      "description": "Javday分类浏览",
+      "requiredVersion": "0.0.1",
+      "version": "1.3.0",
+      "author": "Ti|EL",
+      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/javday_21_rw72.js"
+    },
+    {
+      "id": "xnxxTao",
+      "title": "xnxx",
+      "description": "XNXX",
+      "requiredVersion": "0.0.1",
+      "version": "1.1.2",
+      "author": "廿二日",
+      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/xnxx-1.1.2_125_0vus.js"
+    },
+    {
+      "id": "forward.stripchat",
+      "title": "Stripchat",
+      "description": "Stripchat 直播流模块（低延迟HLS真直播清单 + 多CDN探测 + 广告过滤 + CF Worker代理）",
+      "requiredVersion": "0.0.1",
+      "version": "5.5.6",
+      "author": "Forward",
+      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/stripchat.js"
+    }
+  ]
+}
