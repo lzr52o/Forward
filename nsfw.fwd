@@ -1,5 +1,5 @@
 {
-  "title": "Rex NSFW 清理包（GitHub版）",
+  "title": "Rex NSFW 清理包（GitHub版，23源）",
   "description": "只留 NSFW 源，文件托管在 GitHub forward-hub",
   "icon": "https://rex.lzr52o.ccwu.cc/icon.png",
   "widgets": [
@@ -11,15 +11,6 @@
       "version": "2.0.0",
       "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖|EL",
       "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/91Porn.js"
-    },
-    {
-      "id": "Missav",
-      "title": "MissAV_ovo",
-      "description": "MissAV 视频聚合模块，支持其他模块聚合missav资源、支持高清海报、封面图、预告片、相似推荐、演员信息及头像",
-      "requiredVersion": "0.0.1",
-      "version": "3.2.3",
-      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖|CC|EL|Eric|墨白",
-      "url": "https://raw.githubusercontent.com/lzr52o/forward-hub/master/widgets/MissAV_41_4vk2.js"
     },
     {
       "id": "Pornhub_int",
