@@ -1,7 +1,7 @@
 WidgetMetadata = {
-    id: "variety_hub_ultimate_v4_fix",
+    id: "echo_variety_hub_ultimate_v4_fix",
     title: "全球综艺追更热度榜",
-    author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+    author: "Echo",
     description: "综艺更新时间表，热度榜",
     version: "2.0.4", // 更新版本号
     requiredVersion: "0.0.1",

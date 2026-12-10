@@ -1,8 +1,8 @@
 WidgetMetadata = {
-    id: "movie_ultimate_makka_v2",
+    id: "echo_movie_ultimate_makka_v2",
     title: "全能电影榜",
     description: "提供流行、高分、年度最佳以及按类型探索电影",
-    author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+    author: "Echo",
     version: "1.4.0", // 🚀 升级版本：拆分为三个独立模块，每个模块独占右上角下拉菜单
     requiredVersion: "0.0.1",
     site: "https://t.me/MakkaPakkaOvO",

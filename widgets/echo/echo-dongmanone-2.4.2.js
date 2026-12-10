@@ -13,9 +13,9 @@ for (let year = startYear; year >= 1940; year--) {
 // Widget Metadata (全境聚合版)
 // =========================================================================
 var WidgetMetadata = {
-    id: "anime_omni_fix_pro",
+    id: "echo_anime_omni_fix",
     title: "二次元全境聚合",
-    author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+    author: "Echo",
     description: "一站式聚合多平台动漫榜单 (纯享TMDB海报版 - 实时爬取)。",
     version: "2.5.0", // 🚀 升级：彻底剥离外部JSON，全线转为官方API与实时网页爬取
     requiredVersion: "0.0.1",

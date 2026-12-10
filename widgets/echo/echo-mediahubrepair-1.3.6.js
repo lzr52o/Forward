@@ -4,9 +4,9 @@
  */
 
 WidgetMetadata = {
-    id: "ultimate_media_repair_ui",
+    id: "echo_ultimate_media_repair_ui",
     title: "全球影视 | 分流聚合（防风控版）",
-    author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+    author: "Echo",
     description: "防风控版本，提供给这个模块的普通版有问题的人使用。",
     version: "1.3.6", // 🚀 升级版本号：双模块均接入右上角快速切换菜单
     requiredVersion: "0.0.1",

@@ -1,8 +1,8 @@
 WidgetMetadata = {
-    id: "tmdb_upcoming_center_makka",
+    id: "echo_tmdb_upcoming_center_makka",
     title: "即将上映与热映榜",
     description: "追踪院线即将上映的电影与最新剧集，热度显示，不错过任何一部大片",
-    author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+    author: "Echo",
     version: "1.0.1", // 增加了横竖版年份日期与类型适配
     requiredVersion: "0.0.1",
     site: "https://t.me/MakkaPakkaOvO",

@@ -3,13 +3,13 @@
  * 结合了官方匹配逻辑与自定义高级过滤，全面采用 Promise.all 并发提速，找回原本的速度！
  */
 WidgetMetadata = {
-  id: "danmu_api_Max_binfa",
+  id: "echo_danmu.pro.online",
   title: "并发弹幕",
   version: "1.3.4", // 
   requiredVersion: "0.0.2",
   site: "https://t.me/MakkaPakkaOvO",
   description: "并发搜索多API、自定义名称、繁简互转、数量限制、关键词屏蔽、颜色重写（并发极速版）",
-  author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+  author: "Echo",
   
   globalParams: [
       { name: "serverName", title: "🏷️ 源1 名称", type: "input", value: "主源", description: "例如：弹幕源1" },

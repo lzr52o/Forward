@@ -1,5 +1,5 @@
 WidgetMetadata = {
-    id: "Letterboxd",
+    id: "echo_Letterboxd_makka",
     title: "Letterboxd电影爱好者平台",
     modules: [
         {
@@ -440,7 +440,7 @@ WidgetMetadata = {
     version: "1.2.0", // 🚀 版本升级，记录修复 Actor/Director 页面无法解析的 Bug
     requiredVersion: "0.0.1",
     description: "解析Letterboxd片单内的影片【置顶新增大量特色片单及演员库】",
-    author: "huangxd｜𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+    author: "Echo",
     site: "https://t.me/MakkaPakkaOvO"
 };
 

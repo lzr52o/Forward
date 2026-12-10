@@ -85,10 +85,10 @@ const premiumOptions = SOURCES.filter(s => s.group === "premium").map(s => ({ ti
 
 // ================= 2. 模块元数据定义 =================
 WidgetMetadata = {
-    id: "vod_max_engine_makka",
+    id: "echo_vod_max_engine_makka",
     title: "VOD资源聚合",
     description: "内置海量采集接口（含18+）",
-    author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+    author: "Echo",
     version: "1.0.0",
     requiredVersion: "0.0.1",
     site: "https://t.me/MakkaPakkaOvO",

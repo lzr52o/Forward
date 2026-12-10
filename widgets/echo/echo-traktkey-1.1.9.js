@@ -1,7 +1,7 @@
 WidgetMetadata = {
-    id: "trakt_personal_key",
+    id: "echo_trakt_personal_key",
     title: "Trakt 追剧日历 免key版",
-    author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+    author: "Echo",
     description: "内置 API Key 版：只需填写用户名即可使用。显示追剧日历、待看、收藏及历史记录。",
     version: "1.1.9", // 版本号微升
     requiredVersion: "0.0.1",

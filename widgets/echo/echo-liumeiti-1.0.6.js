@@ -1,7 +1,7 @@
 WidgetMetadata = {
-    id: "platform.originals.ui.fix",
+    id: "echo_platform.originals.ui.fix",
     title: "流媒体·独家原创",
-    author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+    author: "Echo",
     description: "发现Netflix/HBO/腾讯/B站等平台自制内容",
     version: "1.0.6", // 🚀 升级版本号：将平台选择移至右上角下拉菜单
     requiredVersion: "0.0.1",

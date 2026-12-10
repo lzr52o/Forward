@@ -1,7 +1,7 @@
 WidgetMetadata = {
-  id: "makka.platform.originals",
+  id: "echo_makka.platform.originals",
   title: "流媒体·独家原创Pro（更新时间版）",
-  author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+  author: "Echo",
   description: "各平台独播剧，支持右上角快捷切换出品平台。",
   version: "1.1.0", // 🚀 升级版本号：加入右上角平台切换菜单
   requiredVersion: "0.0.1",

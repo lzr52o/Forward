@@ -1,7 +1,7 @@
 WidgetMetadata = {
-    id: "western_trends_hub",
+    id: "echo_western_trends_hub",
     title: "欧美风向标|口碑与热度",
-    author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+    author: "Echo",
     description: "聚合烂番茄(口碑)与流媒体平台(热度)，高精度抓取无Emoji纯净版。",
     version: "1.1.5", // 🚀 修复：烂番茄前端大改版导致失效的问题，引入“逆向DOM树遍历”防封杀解析
     requiredVersion: "0.0.1",
